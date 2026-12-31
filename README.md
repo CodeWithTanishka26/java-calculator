@@ -1,2 +1,2 @@
 # java-calculator
-y first java beginner project
+my first java beginner project
